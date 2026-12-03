@@ -15,5 +15,5 @@
 | Group member | Assignment | Modeling task | Notebook |
 |---|---|---|---|
 | Anh Phan | Student 1 | Penalized linear model (ElasticNet linear regression) and Support Vector Machine (Support Vector Regression, RBF kernel) | `NOTEBOOKS/anh_phan_elasticnet_and_svr.ipynb` |
-| Emerson Brown | Student 2 | Bagging-type model (Random Forest) and Boosting-type model (Gradient Boosting) | |
+| Emerson Brown | Student 2 | Bagging-type model (Random Forest) and Boosting-type model (Gradient Boosting) | `NOTEBOOKS/emerson_brown_ensemble_methods.ipynb` |
 | Braden Cruz | Student 3 | Neural network implemented and trained in PyTorch | `NOTEBOOKS/braden_cruz_pytorch_neural_network.ipynb` |

@@ -19,7 +19,7 @@ The notebooks were run on different machines. Each notebook prints or states the
 | Notebook | Python | Package versions | OS |
 |---|---|---|---|
 | `descriptive_analysis.ipynb` | 3.12 | numpy 1.26.4, pandas 2.2.2, matplotlib 3.8.4, seaborn 0.13.2 | macOS |
-| `anh_phan_elasticnet_and_svr.ipynb` | 3.12 | numpy 1.26.4, pandas 2.2.2, scikit-learn 1.4.2, seaborn 0.13.2 | macOS |
+| `anh_phan_elasticnet_and_svr.ipynb` | 3.12 | numpy 1.26.4, pandas 2.2.2, scikit-learn 1.4.2, matplotlib 3.8.4, seaborn 0.13.2 | macOS |
 | `emerson_brown_ensemble_methods.ipynb` | 3.13 | numpy 2.5.5, pandas 3.1.2, scikit-learn 1.9.1, matplotlib 3.11.2 | Windows |
 | `braden_cruz_pytorch_neural_network.ipynb` | 3.14 | PyTorch 2.14.1, numpy 2.5.2, pandas 3.0.6, scikit-learn 1.9.0, matplotlib 3.11.2 | macOS |
 | `final_reporting_evaluation.ipynb` | 3.12 | numpy 2.5.5, pandas 3.1.2, scikit-learn 1.9.1, matplotlib 3.11.2, seaborn 0.13.2 | macOS |
